@@ -54,11 +54,6 @@ vim.keymap.set("n", "<C-h>", function()
   end
 end, { desc = "Navigate left" })
 
--- Map Oil to <leader>e
-vim.keymap.set("n", "<leader>e", function()
-  require("oil").toggle_float()
-end, { desc = "Toggle Oil file explorer" })
-
 -- Center buffer while navigating
 vim.keymap.set("n", "<C-u>", "<C-u>zz", { desc = "Scroll up and center cursor" })
 vim.keymap.set("n", "<C-d>", "<C-d>zz", { desc = "Scroll down and center cursor" })
@@ -74,4 +69,3 @@ vim.keymap.set("n", "<C-o>", "<C-o>zz", { desc = "Jump backward in jump list and
 vim.keymap.set("n", "%", "%zz", { desc = "Jump to matching bracket and center" })
 vim.keymap.set("n", "*", "*zz", { desc = "Search for word under cursor and center" })
 vim.keymap.set("n", "#", "#zz", { desc = "Search backward for word under cursor and center" })
-

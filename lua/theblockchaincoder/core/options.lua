@@ -22,7 +22,7 @@ vim.opt.incsearch = true
 vim.opt.hlsearch = true
 
 -- Disable text wrap
-vim.opt.wrap = false
+vim.opt.wrap = true
 
 -- Set leader key to space
 vim.g.mapleader = " "
@@ -92,3 +92,5 @@ vim.opt.guicursor = {
 -- 	-- virtual_text = { current_line = true },
 -- 	virtual_lines = false,
 -- })
+--
+vim.opt.winborder = "rounded"
