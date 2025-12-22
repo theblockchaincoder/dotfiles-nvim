@@ -24,7 +24,16 @@ return {
 
     telescope.setup({
       defaults = {
-        path_display = { "smart" },
+        -- path_display = { "smart" },
+        dynamic_preview_title = true,
+        winblend = 10,
+        sorting_strategy = "ascending",
+        layout_strategy = "vertical",
+        layout_config = {
+          prompt_position = "bottom",
+          height = 0.7,
+          width = 0.7,
+        },
         mappings = {
           i = {
             ["<C-k>"] = actions.move_selection_previous, -- move to prev result
